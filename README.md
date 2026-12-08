@@ -747,6 +747,12 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 4. Push to the branch (`git push origin my-new-feature`)
 5. Create a new Pull Request
 
+## 👤 Author
+
+George Kosmopoulos is a Brussels-based software engineer and sociologist. He has built web and mobile apps since 2015 and is a senior backend engineer at Cowboy, the e-bike company. He builds Rails and AI-agent tooling (rcrewai, rcrewai-rails, Nakyma), writes about AI and organisational uncertainty, and facilitates future-scenario workshops. Previously he was CTO at Yuman and taught 500+ developers at Le Wagon Brussels.
+
+Website: [gkosmo.eu](https://www.gkosmo.eu)
+
 ## 📄 License
 
 RCrewAI is released under the [MIT License](LICENSE).
