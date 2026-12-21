@@ -25,16 +25,17 @@ Gem::Specification.new do |spec|
     • Ruby-First Design: Built specifically for Ruby developers with idiomatic patterns
     • CLI Tools: Command-line interface for creating and managing AI crews
   DESC
-  spec.homepage = 'https://github.com/gkosmo/rcrewAI'
+  source_uri = 'https://github.com/gkosmo/rcrewAI'
+  spec.homepage = 'https://www.gkosmo.eu'
   spec.license = 'MIT'
   spec.required_ruby_version = '>= 3.0.0'
 
   spec.metadata['homepage_uri'] = spec.homepage
-  spec.metadata['source_code_uri'] = spec.homepage
-  spec.metadata['changelog_uri'] = "#{spec.homepage}/blob/main/CHANGELOG.md"
+  spec.metadata['source_code_uri'] = source_uri
+  spec.metadata['changelog_uri'] = "#{source_uri}/blob/main/CHANGELOG.md"
   spec.metadata['documentation_uri'] = 'https://gkosmo.github.io/rcrewAI/'
-  spec.metadata['bug_tracker_uri'] = "#{spec.homepage}/issues"
-  spec.metadata['wiki_uri'] = "#{spec.homepage}/wiki"
+  spec.metadata['bug_tracker_uri'] = "#{source_uri}/issues"
+  spec.metadata['wiki_uri'] = "#{source_uri}/wiki"
   spec.metadata['rubygems_mfa_required'] = 'true'
 
   # Specify which files should be added to the gem when it is released.
